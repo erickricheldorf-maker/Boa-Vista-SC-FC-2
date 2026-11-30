@@ -13,7 +13,7 @@
 
     <header class="bv-header">
         <div class="bv-identidade">
-            <img src="assets/escudo-boa-vista-fc.png" alt="Escudo do Boa Vista FC">
+            <img src="img/escudo-boa-vista-fc.png" alt="Escudo do Boa Vista FC">
             <h1>BOA VISTA FC</h1>
         </div>
     </header>
@@ -41,7 +41,7 @@
             </p>
             <img
                 class="campo-img"
-                src="assets/estadio-boa-vista-fc.jpg"
+                src="img/estadio-boa-vista-fc.jpg"
                 alt="Campo Comunitário do Boa Vista"
             >
         </section>
@@ -50,7 +50,7 @@
             <h2>Elenco 2026</h2>
             <p>Conheça alguns dos jogadores que fazem parte da equipe.</p>
 
-            <ul>
+            <ul class="lista-elenco">
                 <li>
                     Goleiros
                     <ul>
@@ -91,7 +91,7 @@
             <h2>Cronograma de Treinos</h2>
 
             <div class="tabela-container">
-                <table>
+                <table class="cronograma">
                     <thead>
                         <tr>
                             <th>Dia</th>
@@ -101,15 +101,28 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Sábado</td>
+                            <td>Segunda-Feira e Quinta-Feira</td>
                             <td>09:00</td>
-                            <td>Treino geral</td>
+                            <td>Treino sub 15</td>
                         </tr>
                         <tr>
-                            <td>Sábado</td>
-                            <td>10:30</td>
-                            <td>Treino tático</td>
+                            <td>Terça-Feira e Sexta-Feira</td>
+                            <td>09:00</td>
+                            <td>Treino Sub 17</td>
                         </tr>
+
+                        <tr>
+                            <td>Quarta-Feira e Sábado</td>
+                            <td>09:00</td>
+                            <td>Treino Adulto</td>
+                        </tr>
+
+                        <tr>
+                            <td>Domingo</td>
+                            <td>10:00</td>
+                            <td>Dia de Jogo</td>
+                        </tr>
+
                     </tbody>
                 </table>
             </div>
@@ -119,7 +132,7 @@
             <h2>Inscrição para a Peneira</h2>
             <p>Preencha os dados abaixo para participar da seleção.</p>
 
-            <form class="form-peneira" id="formPeneira">
+            <form class="form-peneira" id="formPeneira" novalidate>
 
                 <fieldset>
                     <legend>Dados pessoais</legend>
@@ -181,14 +194,14 @@
 
                     <div class="campo">
                         <label for="horas">Quantas horas pode treinar por dia?</label>
-                        <input type="number" id="horas" name="horas" min="1" max="8" step="0.5" required>
+                        <input type="number" id="horas" name="horas" min="0.5" max="8" step="0.5" required>
                     </div>
                 </fieldset>
 
                 <button type="submit">Enviar inscrição</button>
 
-                <p id="mensagem" role="alert" aria-live="assertive"></p>
-                <p id="resultado" role="status" aria-live="polite"></p>
+                <p class="mensagem" id="mensagem" role="alert" aria-live="assertive"></p>
+                <p class="resultado" id="resultado" role="status" aria-live="polite"></p>
 
             </form>
         </section>
